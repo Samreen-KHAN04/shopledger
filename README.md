@@ -23,6 +23,26 @@ Open `http://localhost:3130` in a browser.
 
 The local `data/db.json` file is ignored by Git. It contains the app's working records; do not commit real customer or shop data. The checked-in `data/db.example.json` is an empty starter database.
 
+## Screenshots
+
+These screenshots use synthetic demo records only.
+
+### POS dashboard
+
+![ShopLedger POS dashboard with demo products](docs/screenshots/dashboard.png)
+
+### Order history
+
+![ShopLedger order history with demo orders](docs/screenshots/orders.png)
+
+### Khata ledger
+
+![ShopLedger Khata accounts and demo settlement](docs/screenshots/khata-ledger.png)
+
+### GST invoice
+
+![ShopLedger printable GST invoice for a demo order](docs/screenshots/invoice.png)
+
 ## Tests
 
 Run the built-in Node test suite:
